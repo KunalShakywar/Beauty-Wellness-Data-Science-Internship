@@ -1,0 +1,17 @@
+WEEK 3 DATA CLEANING SUMMARY
+========================================
+Final Records: 623
+Final Columns: 24
+Duplicate Records: 0
+
+Outlier Detection:
+Product Price: 59
+Product Rating: 26
+Product Reviews Count: 95
+
+Remaining Missing Values:
+Product Url: 15
+Product Rating: 74
+Product Reviews Count: 62
+Product Rating Normalized: 74
+Product Reviews Count Normalized: 62
